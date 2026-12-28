@@ -1,0 +1,2591 @@
+{
+"total": 490.993333333333,
+"shots": [
+{
+"kind": "film",
+"src": "pal",
+"at": 52,
+"tin": "none",
+"ov": [
+{
+"k": "big",
+"t": 0.48,
+"s": "NOTHING",
+"x": 960,
+"y": 520,
+"z": 300
+},
+{
+"k": "big",
+"t": 2.038,
+"s": "BEGINS TODAY",
+"x": 960,
+"y": 760,
+"z": 200,
+"col": "red"
+}
+],
+"line": "a0",
+"a": 0,
+"b": 3.724,
+"id": "a0_0",
+"yr": null,
+"lb": "Palomar Observatory, California"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 210.5,
+"tin": "burn",
+"nolb": 1,
+"line": "a1",
+"a": 3.724,
+"b": 6.863,
+"id": "a1_0",
+"yr": null,
+"ov": []
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "a1",
+"a": 6.863,
+"b": 12.139,
+"id": "a1_1",
+"yr": null,
+"ov": []
+},
+{
+"kind": "film",
+"src": "times",
+"at": 737.2,
+"tin": "flash",
+"y": 0.2,
+"line": "a2",
+"a": 12.139,
+"b": 13.731,
+"id": "a2_0",
+"yr": null,
+"lb": "New York, 1932 home movie",
+"ov": []
+},
+{
+"kind": "film",
+"src": "haiti",
+"at": 272,
+"tin": "whip",
+"ov": [
+{
+"k": "big",
+"t": 13.731,
+"s": "1804",
+"x": 330,
+"y": 960,
+"z": 250
+}
+],
+"line": "a2",
+"a": 13.731,
+"b": 14.935,
+"id": "a2_1",
+"yr": null,
+"lb": "Haiti, filmed 1942"
+},
+{
+"kind": "film",
+"src": "linc",
+"at": 3535,
+"tin": "whip",
+"ov": [
+{
+"k": "big",
+"t": 14.935,
+"s": "1863",
+"x": 330,
+"y": 960,
+"z": 250
+}
+],
+"line": "a2",
+"a": 14.935,
+"b": 17.408,
+"id": "a2_2",
+"yr": null,
+"lb": "“Abraham Lincoln”, 1930 film"
+},
+{
+"kind": "film",
+"src": "frank",
+"at": 282,
+"tin": "whip",
+"ov": [
+{
+"k": "big",
+"t": 17.408,
+"s": "1818",
+"x": 330,
+"y": 960,
+"z": 250
+}
+],
+"line": "a2",
+"a": 17.408,
+"b": 18.993,
+"id": "a2_3",
+"yr": null,
+"lb": "“Frankenstein”, 1910 film"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 822,
+"tin": "glitch",
+"ov": [
+{
+"k": "big",
+"t": 18.993,
+"s": "1983",
+"x": 330,
+"y": 960,
+"z": 250
+}
+],
+"line": "a2",
+"a": 18.993,
+"b": 21.605,
+"id": "a2_4",
+"yr": null,
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "code",
+"tin": "flash",
+"line": "a3",
+"a": 21.605,
+"b": 23.884,
+"id": "a3_0",
+"yr": null,
+"ov": []
+},
+{
+"kind": "film",
+"src": "caesar",
+"at": 2415,
+"tin": "whip",
+"nolb": 0,
+"line": "a4",
+"a": 23.884,
+"b": 26.143,
+"id": "a4_0",
+"yr": null,
+"lb": "“Julius Caesar”, 1914 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "cabiria",
+"at": 232,
+"tin": "burn",
+"ov": [
+{
+"k": "big",
+"t": 27.646,
+"s": "A WAR YOU’VE NEVER HEARD OF",
+"x": 960,
+"y": 960,
+"z": 108
+}
+],
+"line": "a4",
+"a": 26.143,
+"b": 29.105,
+"id": "a4_1",
+"yr": null,
+"lb": "“Cabiria”, 1914 film"
+},
+{
+"kind": "film",
+"src": "bargain",
+"at": 50,
+"tin": "zoom",
+"rev": 1,
+"ov": [
+{
+"k": "q",
+"t": 29.789,
+"s": "we have to go backwards",
+"y": 600,
+"z": 130
+}
+],
+"line": "a5",
+"a": 29.105,
+"b": 32.016,
+"id": "a5_0",
+"yr": null,
+"lb": "14th Street, New York, 1905"
+},
+{
+"kind": "film",
+"src": "usm",
+"at": 99.5,
+"ov": [
+{
+"k": "big",
+"t": 35.273,
+"s": "00:00",
+"x": 960,
+"y": 640,
+"z": 360
+}
+],
+"line": "b1",
+"a": 33.916,
+"b": 36.414,
+"id": "b1_0",
+"yr": "2002",
+"tin": "rw",
+"yrin": 1,
+"lb": "Coins being made, US Mint film"
+},
+{
+"kind": "code",
+"tin": "whip",
+"line": "b1",
+"a": 36.414,
+"b": 39.351,
+"id": "b1_1",
+"yr": "2002",
+"ov": []
+},
+{
+"kind": "film",
+"src": "printing",
+"at": 386,
+"ov": [
+{
+"k": "count",
+"t": 39.351,
+"to": 7400000000,
+"s": "banknotes"
+}
+],
+"line": "b2",
+"a": 39.351,
+"b": 41.59,
+"id": "b2_0",
+"yr": "2002",
+"tin": "rw",
+"lb": "Printing works, 1947 film"
+},
+{
+"kind": "film",
+"src": "usm",
+"at": 73.5,
+"tin": "whip",
+"ov": [
+{
+"k": "count",
+"t": 41.59,
+"to": 38200000000,
+"s": "coins"
+}
+],
+"line": "b2",
+"a": 41.59,
+"b": 43.426,
+"id": "b2_1",
+"yr": "2002",
+"lb": "Coins being made, US Mint film"
+},
+{
+"kind": "film",
+"src": "usm",
+"at": 117.5,
+"tin": "zoom",
+"ov": [
+{
+"k": "clock",
+"t": 43.426,
+"hit": 46.9,
+"a": "23:59:59",
+"b": "00:00:00",
+"c": "LEGAL TENDER"
+}
+],
+"line": "b2",
+"a": 43.426,
+"b": 47.879,
+"id": "b2_2",
+"yr": "2002",
+"lb": "Coins being made, US Mint film"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 1021,
+"tin": "glitch",
+"ov": [
+{
+"k": "q",
+"t": 51.096,
+"s": "only on screens and statements",
+"y": 930,
+"z": 92
+},
+{
+"k": "big",
+"t": 47.879,
+"s": "1999",
+"x": 1560,
+"y": 345,
+"z": 230
+}
+],
+"line": "b3",
+"a": 47.879,
+"b": 53.565,
+"id": "b3_0",
+"yr": "2002",
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "film",
+"src": "usm",
+"at": 34,
+"tin": "flash",
+"line": "b3",
+"a": 53.565,
+"b": 56.102,
+"id": "b3_1",
+"yr": "2002",
+"lb": "Coins being made, US Mint film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "usm",
+"at": 74.5,
+"tin": "zoom",
+"at2": 1,
+"ov": [
+{
+"k": "q",
+"t": 56.102,
+"s": "something you could drop",
+"y": 930,
+"z": 92
+}
+],
+"line": "b3",
+"a": 56.102,
+"b": 57.523,
+"id": "b3_2",
+"yr": "2002",
+"lb": "Coins being made, US Mint film"
+},
+{
+"kind": "film",
+"src": "prag45",
+"at": 80,
+"line": "n1",
+"a": 59.423,
+"b": 62.863,
+"id": "n1_0",
+"yr": "1993",
+"tin": "rw",
+"yrin": 1,
+"lb": "Prague, 1945 newsreel",
+"ov": []
+},
+{
+"kind": "film",
+"src": "prag45",
+"at": 190,
+"tin": "whip",
+"line": "n1",
+"a": 62.863,
+"b": 65.284,
+"id": "n1_1",
+"yr": "1993",
+"lb": "Prague, 1945 newsreel",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "burn",
+"line": "n1",
+"a": 65.284,
+"b": 70.148,
+"id": "n1_2",
+"yr": "1993",
+"ov": []
+},
+{
+"kind": "film",
+"src": "prag45",
+"at": 171,
+"tin": "flash",
+"ov": [
+{
+"k": "strike",
+"t": 70.198,
+"s": "WAR"
+}
+],
+"line": "n2",
+"a": 70.148,
+"b": 70.579,
+"id": "n2_0",
+"yr": "1993",
+"lb": "Prague, 1945 newsreel"
+},
+{
+"kind": "film",
+"src": "prag45",
+"at": 146.4,
+"tin": "cut",
+"ov": [
+{
+"k": "strike",
+"t": 70.579,
+"s": "SHOTS"
+}
+],
+"line": "n2",
+"a": 70.579,
+"b": 71.406,
+"id": "n2_1",
+"yr": "1993",
+"lb": "Prague, 1945 newsreel"
+},
+{
+"kind": "film",
+"src": "prag45",
+"at": 92.5,
+"tin": "cut",
+"ov": [
+{
+"k": "strike",
+"t": 71.406,
+"s": "REFERENDUM",
+"z": 230
+}
+],
+"line": "n2",
+"a": 71.406,
+"b": 72.99,
+"id": "n2_2",
+"yr": "1993",
+"lb": "Prague, 1945 newsreel"
+},
+{
+"kind": "film",
+"src": "prag45",
+"at": 153,
+"tin": "burn",
+"ov": [
+{
+"k": "q",
+"t": 72.99,
+"s": "The Velvet Divorce",
+"y": 600,
+"z": 190
+}
+],
+"line": "n2",
+"a": 72.99,
+"b": 75.401,
+"id": "n2_3",
+"yr": "1993",
+"lb": "Prague, 1945 newsreel"
+},
+{
+"kind": "film",
+"src": "mint",
+"at": 143,
+"tin": "whip",
+"ov": [
+{
+"k": "split",
+"t": 76.296,
+"s": "TRAINS"
+}
+],
+"line": "n2",
+"a": 75.401,
+"b": 77.33,
+"id": "n2_4",
+"yr": "1993",
+"lb": "US Post Office train, 1920s film"
+},
+{
+"kind": "film",
+"src": "prag45",
+"at": 86,
+"tin": "whip",
+"ov": [
+{
+"k": "split",
+"t": 77.33,
+"s": "ARMY"
+}
+],
+"line": "n2",
+"a": 77.33,
+"b": 78.845,
+"id": "n2_5",
+"yr": "1993",
+"lb": "Prague, 1945 newsreel"
+},
+{
+"kind": "film",
+"src": "usm",
+"at": 101.5,
+"tin": "whip",
+"ov": [
+{
+"k": "split",
+"t": 78.845,
+"s": "GOLD",
+"no": 1
+}
+],
+"line": "n2",
+"a": 78.845,
+"b": 81.983,
+"id": "n2_6",
+"yr": "1993",
+"lb": "Coins being made, US Mint film"
+},
+{
+"kind": "code",
+"tin": "flash",
+"line": "n3",
+"a": 81.983,
+"b": 87.908,
+"id": "n3_0",
+"yr": "1993",
+"ov": []
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 826,
+"ov": [
+{
+"k": "big",
+"t": 92.018,
+"s": "400 COMPUTERS",
+"x": 960,
+"y": 950,
+"z": 170
+}
+],
+"line": "c1",
+"a": 89.808,
+"b": 95.363,
+"id": "c1_0",
+"yr": "1983",
+"tin": "rw",
+"yrin": 1,
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 596,
+"tin": "glitch",
+"line": "c1",
+"a": 95.363,
+"b": 97.394,
+"id": "c1_1",
+"yr": "1983",
+"lb": "NASA film on Apollo computers, c. 1970",
+"ov": []
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 847,
+"tin": "zoom",
+"ov": [
+{
+"k": "big",
+"t": 98.887,
+"s": "DEADLINE",
+"x": 960,
+"y": 640,
+"z": 330,
+"col": "red"
+}
+],
+"line": "c1",
+"a": 97.394,
+"b": 100.064,
+"id": "c1_2",
+"yr": "1983",
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 132,
+"tin": "glitch",
+"ov": [
+{
+"k": "strike",
+"t": 100.364,
+"at": 102.693,
+"s": "NCP",
+"z": 380
+}
+],
+"line": "c2",
+"a": 100.064,
+"b": 103.655,
+"id": "c2_0",
+"yr": "1983",
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 655.3,
+"tin": "glitch",
+"ov": [
+{
+"k": "big",
+"t": 103.655,
+"s": "TCP/IP",
+"x": 960,
+"y": 640,
+"z": 360,
+"col": "gold"
+}
+],
+"line": "c2",
+"a": 103.655,
+"b": 106.473,
+"id": "c2_1",
+"yr": "1983",
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 690,
+"tin": "whip",
+"line": "c3",
+"a": 106.473,
+"b": 108.476,
+"id": "c3_0",
+"yr": "1983",
+"lb": "NASA film on Apollo computers, c. 1970",
+"ov": []
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 965.8,
+"tin": "whip",
+"ov": [
+{
+"k": "big",
+"t": 109.255,
+"s": "LATE",
+"x": 960,
+"y": 640,
+"z": 360,
+"col": "red"
+}
+],
+"line": "c3",
+"a": 108.476,
+"b": 110.175,
+"id": "c3_1",
+"yr": "1983",
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "code",
+"tin": "flash",
+"line": "c3",
+"a": 110.175,
+"b": 117.135,
+"id": "c3_2",
+"yr": "1983",
+"ov": []
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 1108,
+"tin": "glitch",
+"line": "c4",
+"a": 117.135,
+"b": 119.319,
+"id": "c4_0",
+"yr": "1983",
+"lb": "NASA film on Apollo computers, c. 1970",
+"ov": []
+},
+{
+"kind": "film",
+"src": "bell",
+"at": 22,
+"tin": "zoom",
+"ov": [
+{
+"k": "play",
+"t": 119.959
+}
+],
+"line": "c4",
+"a": 119.319,
+"b": 122.811,
+"id": "c4_1",
+"yr": "1983",
+"lb": "Bell Telephone film, 1964"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 555,
+"ov": [
+{
+"k": "clock",
+"t": 124.911,
+"hit": 125.839,
+"a": "23:59:59",
+"b": "00:00:00",
+"c": "1 JANUARY 1970"
+}
+],
+"line": "d1",
+"a": 124.711,
+"b": 126.532,
+"id": "d1_0",
+"yr": "1970",
+"tin": "rw",
+"yrin": 1,
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 614,
+"tin": "cut",
+"ov": [
+{
+"k": "big",
+"t": 128.404,
+"s": "NOTHING HAPPENED",
+"x": 960,
+"y": 640,
+"z": 190
+}
+],
+"line": "d1",
+"a": 126.532,
+"b": 130.303,
+"id": "d1_1",
+"yr": "1970",
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 866,
+"tin": "burn",
+"ov": [
+{
+"k": "q",
+"t": 133.329,
+"s": "the beginning of time",
+"y": 600,
+"z": 160
+}
+],
+"line": "d2",
+"a": 130.303,
+"b": 134.836,
+"id": "d2_0",
+"yr": "1970",
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 150,
+"tin": "zoom",
+"ov": [
+{
+"k": "epoch",
+"t": 134.836
+}
+],
+"line": "d2",
+"a": 134.836,
+"b": 139.748,
+"id": "d2_1",
+"yr": "1970",
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "film",
+"src": "nasa",
+"at": 365.2,
+"tin": "whip",
+"ov": [
+{
+"k": "big",
+"t": 143.856,
+"s": "“CONVENIENT”",
+"x": 960,
+"y": 930,
+"z": 170,
+"col": "gold"
+}
+],
+"line": "d3",
+"a": 139.748,
+"b": 144.637,
+"id": "d3_0",
+"yr": "1970",
+"lb": "NASA film on Apollo computers, c. 1970"
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "d3",
+"a": 144.637,
+"b": 151.952,
+"id": "d3_1",
+"yr": "1970",
+"ov": []
+},
+{
+"kind": "film",
+"src": "liberty",
+"at": 12,
+"line": "e1",
+"a": 153.852,
+"b": 156.202,
+"id": "e1_0",
+"yr": "1892",
+"tin": "rw",
+"yrin": 1,
+"lb": "Statue of Liberty, 1898",
+"ov": []
+},
+{
+"kind": "film",
+"src": "ellis",
+"at": 30,
+"tin": "burn",
+"line": "e1",
+"a": 156.202,
+"b": 158.737,
+"id": "e1_1",
+"yr": "1892",
+"lb": "Ellis Island, filmed 1903",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "e1",
+"a": 158.737,
+"b": 159.972,
+"id": "e1_2",
+"yr": "1892",
+"ov": []
+},
+{
+"kind": "film",
+"src": "ellis",
+"at": 72,
+"tin": "whip",
+"nolb": 0,
+"line": "e1",
+"a": 159.972,
+"b": 163.937,
+"id": "e1_3",
+"yr": "1892",
+"lb": "Ellis Island, filmed 1903",
+"ov": []
+},
+{
+"kind": "film",
+"src": "ellis",
+"at": 90,
+"tin": "burn",
+"line": "e2",
+"a": 163.937,
+"b": 167.259,
+"id": "e2_0",
+"yr": "1892",
+"lb": "Ellis Island, filmed 1903",
+"ov": []
+},
+{
+"kind": "film",
+"src": "sky",
+"at": 14,
+"tin": "whip",
+"nolb": 1,
+"line": "e2",
+"a": 167.259,
+"b": 169.299,
+"id": "e2_1",
+"yr": "1892",
+"ov": []
+},
+{
+"kind": "film",
+"src": "ellis",
+"at": 111,
+"tin": "flash",
+"ov": [
+{
+"k": "big",
+"t": 170.829,
+"s": "$10 IN GOLD",
+"x": 960,
+"y": 950,
+"z": 170,
+"col": "gold"
+}
+],
+"line": "e2",
+"a": 169.299,
+"b": 174.791,
+"id": "e2_2",
+"yr": "1892",
+"lb": "Ellis Island, filmed 1903"
+},
+{
+"kind": "film",
+"src": "ellis",
+"at": 118,
+"tin": "zoom",
+"nolb": 1,
+"ov": [
+{
+"k": "count",
+"t": 175.039,
+"to": 12000000,
+"s": "people"
+}
+],
+"line": "e3",
+"a": 174.791,
+"b": 177.495,
+"id": "e3_0",
+"yr": "1892"
+},
+{
+"kind": "film",
+"src": "ellis",
+"at": 137,
+"tin": "flash",
+"nolb": 1,
+"ov": [
+{
+"k": "real",
+"t": 177.495,
+"s": "REAL FOOTAGE",
+"s2": "Ellis Island, 1903. Library of Congress"
+}
+],
+"line": "e3",
+"a": 177.495,
+"b": 181.407,
+"id": "e3_1",
+"yr": "1892"
+},
+{
+"kind": "film",
+"src": "bargain",
+"at": 40,
+"tin": "burn",
+"line": "e4",
+"a": 181.407,
+"b": 185.309,
+"id": "e4_0",
+"yr": "1892",
+"lb": "14th Street, New York, 1905",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "whip",
+"line": "e4",
+"a": 185.309,
+"b": 187.815,
+"id": "e4_1",
+"yr": "1892",
+"ov": []
+},
+{
+"kind": "film",
+"src": "bargain",
+"at": 62,
+"tin": "cut",
+"line": "e4",
+"a": 187.815,
+"b": 189.661,
+"id": "e4_2",
+"yr": "1892",
+"lb": "14th Street, New York, 1905",
+"ov": []
+},
+{
+"kind": "film",
+"src": "ellis",
+"at": 98,
+"tin": "flash",
+"ov": [
+{
+"k": "stamp",
+"t": 189.661,
+"s": "WRONG ANNIE"
+}
+],
+"line": "e4",
+"a": 189.661,
+"b": 191.961,
+"id": "e4_3",
+"yr": "1892",
+"lb": "Ellis Island, filmed 1903"
+},
+{
+"kind": "code",
+"tin": "whip",
+"line": "e5",
+"a": 191.961,
+"b": 195.497,
+"id": "e5_0",
+"yr": "1892",
+"ov": []
+},
+{
+"kind": "film",
+"src": "sky",
+"at": 88,
+"tin": "zoom",
+"ov": [
+{
+"k": "q",
+"t": 196.647,
+"s": "she never left New York",
+"y": 930,
+"z": 100
+}
+],
+"line": "e5",
+"a": 195.497,
+"b": 198.069,
+"id": "e5_1",
+"yr": "1892",
+"lb": "New York, filmed 1903"
+},
+{
+"kind": "film",
+"src": "sky",
+"at": 122,
+"tin": "whip",
+"ov": [
+{
+"k": "big",
+"t": 198.069,
+"s": "2006",
+"x": 1560,
+"y": 345,
+"z": 230
+}
+],
+"line": "e5",
+"a": 198.069,
+"b": 201.25,
+"id": "e5_2",
+"yr": "1892",
+"lb": "New York, filmed 1903"
+},
+{
+"kind": "film",
+"src": "liberty",
+"at": 23,
+"tin": "burn",
+"nolb": 1,
+"ov": [
+{
+"k": "q",
+"t": 202.943,
+"s": "in an unmarked grave",
+"y": 930,
+"z": 100
+}
+],
+"line": "e5",
+"a": 201.25,
+"b": 204.984,
+"id": "e5_3",
+"yr": "1892"
+},
+{
+"kind": "film",
+"src": "liberty",
+"at": 36,
+"tin": "burn",
+"nolb": 1,
+"ov": [
+{
+"k": "big",
+"t": 205.184,
+"s": "ANNIE MOORE",
+"x": 960,
+"y": 560,
+"z": 190
+},
+{
+"k": "q",
+"t": 205.784,
+"s": "1874 – 1924",
+"y": 690,
+"z": 90
+}
+],
+"line": "e6",
+"a": 204.984,
+"b": 207.169,
+"id": "e6_0",
+"yr": "1892"
+},
+{
+"kind": "film",
+"src": "linc",
+"at": 2790,
+"line": "f1",
+"a": 209.069,
+"b": 211.305,
+"id": "f1_0",
+"yr": "1863",
+"tin": "rw",
+"yrin": 1,
+"lb": "“Abraham Lincoln”, 1930 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "linc",
+"at": 3508,
+"tin": "burn",
+"line": "f1",
+"a": 211.305,
+"b": 213.522,
+"id": "f1_1",
+"yr": "1863",
+"lb": "“Abraham Lincoln”, 1930 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "linc",
+"at": 3614,
+"tin": "whip",
+"ov": [
+{
+"k": "big",
+"t": 213.522,
+"s": "HOURS",
+"x": 360,
+"y": 960,
+"z": 190
+}
+],
+"line": "f1",
+"a": 213.522,
+"b": 217.853,
+"id": "f1_2",
+"yr": "1863",
+"lb": "“Abraham Lincoln”, 1930 film"
+},
+{
+"kind": "film",
+"src": "linc",
+"at": 2734,
+"tin": "whip",
+"line": "f2",
+"a": 217.853,
+"b": 219.328,
+"id": "f2_0",
+"yr": "1863",
+"lb": "“Abraham Lincoln”, 1930 film",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "f2",
+"a": 219.328,
+"b": 223.9,
+"id": "f2_1",
+"yr": "1863",
+"ov": []
+},
+{
+"kind": "film",
+"src": "linc",
+"at": 3527,
+"tin": "burn",
+"line": "f3",
+"a": 223.9,
+"b": 228.9,
+"id": "f3_0",
+"yr": "1863",
+"lb": "“Abraham Lincoln”, 1930 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "linc",
+"at": 3650,
+"tin": "whip",
+"line": "f3",
+"a": 228.9,
+"b": 231.844,
+"id": "f3_1",
+"yr": "1863",
+"lb": "“Abraham Lincoln”, 1930 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "linc",
+"at": 4110,
+"tin": "zoom",
+"line": "f3",
+"a": 231.844,
+"b": 233.068,
+"id": "f3_2",
+"yr": "1863",
+"lb": "“Abraham Lincoln”, 1930 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "linc",
+"at": 3536,
+"tin": "burn",
+"ov": [
+{
+"k": "q",
+"t": 233.081,
+"s": "I never, in my life, felt more certain that I was doing right",
+"y": 790,
+"z": 100
+}
+],
+"line": "f4",
+"a": 233.068,
+"b": 237.737,
+"id": "f4_0",
+"yr": "1863",
+"lb": "“Abraham Lincoln”, 1930 film"
+},
+{
+"kind": "film",
+"src": "linc",
+"at": 2737,
+"tin": "flash",
+"ov": [
+{
+"k": "big",
+"t": 238.202,
+"s": "SIGNED",
+"x": 960,
+"y": 640,
+"z": 360,
+"col": "red"
+}
+],
+"line": "f4",
+"a": 237.737,
+"b": 239.321,
+"id": "f4_1",
+"yr": "1863",
+"lb": "“Abraham Lincoln”, 1930 film"
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "f5",
+"a": 239.321,
+"b": 244.802,
+"id": "f5_0",
+"yr": "1863",
+"ov": []
+},
+{
+"kind": "film",
+"src": "linc",
+"at": 4384,
+"tin": "burn",
+"line": "f5",
+"a": 244.802,
+"b": 247.701,
+"id": "f5_1",
+"yr": "1863",
+"lb": "“Abraham Lincoln”, 1930 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "troops",
+"at": 28,
+"tin": "whip",
+"ov": [
+{
+"k": "count",
+"t": 248.359,
+"to": 200000,
+"s": "Black soldiers and sailors, 1863–65"
+}
+],
+"line": "f5",
+"a": 247.701,
+"b": 253.887,
+"id": "f5_2",
+"yr": "1863",
+"lb": "Black US soldiers, 1898"
+},
+{
+"kind": "film",
+"src": "london",
+"at": 66,
+"line": "g1",
+"a": 255.787,
+"b": 257.616,
+"id": "g1_0",
+"yr": "1818",
+"tin": "rw",
+"yrin": 1,
+"lb": "London, 1920s film",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "g1",
+"a": 257.616,
+"b": 261.082,
+"id": "g1_1",
+"yr": "1818",
+"ov": []
+},
+{
+"kind": "film",
+"src": "printing",
+"at": 561.6,
+"tin": "whip",
+"ov": [
+{
+"k": "big",
+"t": 261.082,
+"s": "500 COPIES",
+"x": 960,
+"y": 640,
+"z": 250
+}
+],
+"line": "g1",
+"a": 261.082,
+"b": 262.598,
+"id": "g1_2",
+"yr": "1818",
+"lb": "Printing works, 1947 film"
+},
+{
+"kind": "film",
+"src": "printing",
+"at": 152,
+"tin": "flash",
+"ov": [
+{
+"k": "q",
+"t": 262.887,
+"s": "author: ————",
+"y": 600,
+"z": 170
+}
+],
+"line": "g1",
+"a": 262.598,
+"b": 264.635,
+"id": "g1_3",
+"yr": "1818",
+"lb": "Printing works, 1947 film"
+},
+{
+"kind": "film",
+"src": "frank",
+"at": 22.3,
+"tin": "burn",
+"line": "g2",
+"a": 264.635,
+"b": 267.201,
+"id": "g2_0",
+"yr": "1818",
+"lb": "“Frankenstein”, 1910 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "london",
+"at": 684,
+"tin": "whip",
+"line": "g2",
+"a": 267.201,
+"b": 269.753,
+"id": "g2_1",
+"yr": "1818",
+"lb": "London, 1920s film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "printing",
+"at": 466,
+"tin": "cut",
+"line": "g2",
+"a": 269.753,
+"b": 272.757,
+"id": "g2_2",
+"yr": "1818",
+"lb": "Printing works, 1947 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "frank",
+"at": 92,
+"tin": "flash",
+"ov": [
+{
+"k": "big",
+"t": 275.622,
+"s": "18",
+"x": 960,
+"y": 700,
+"z": 480
+}
+],
+"line": "g3",
+"a": 272.757,
+"b": 276.27,
+"id": "g3_0",
+"yr": "1818",
+"lb": "“Frankenstein”, 1910 film"
+},
+{
+"kind": "film",
+"src": "frank",
+"at": 149,
+"tin": "cut",
+"ov": [
+{
+"k": "big",
+"t": 276.789,
+"s": "20",
+"x": 960,
+"y": 700,
+"z": 480
+}
+],
+"line": "g3",
+"a": 276.27,
+"b": 278.411,
+"id": "g3_1",
+"yr": "1818",
+"lb": "“Frankenstein”, 1910 film"
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "g3",
+"a": 278.411,
+"b": 280.163,
+"id": "g3_2",
+"yr": "1818",
+"ov": []
+},
+{
+"kind": "film",
+"src": "frank",
+"at": 279,
+"tin": "flash",
+"ov": [
+{
+"k": "big",
+"t": 281.266,
+"s": "FRANKENSTEIN",
+"x": 960,
+"y": 930,
+"z": 230,
+"col": "red"
+}
+],
+"line": "g3",
+"a": 280.163,
+"b": 282.629,
+"id": "g3_3",
+"yr": "1818",
+"lb": "“Frankenstein”, 1910 film"
+},
+{
+"kind": "film",
+"src": "haiti",
+"at": 108,
+"line": "h1",
+"a": 284.529,
+"b": 287.183,
+"id": "h1_0",
+"yr": "1804",
+"tin": "rw",
+"yrin": 1,
+"lb": "Haiti, filmed 1942",
+"ov": []
+},
+{
+"kind": "film",
+"src": "haiti",
+"at": 432,
+"tin": "whip",
+"line": "h1",
+"a": 287.183,
+"b": 289.956,
+"id": "h1_1",
+"yr": "1804",
+"lb": "Haiti, filmed 1942",
+"ov": []
+},
+{
+"kind": "film",
+"src": "haiti",
+"at": 459,
+"tin": "burn",
+"line": "h1",
+"a": 289.956,
+"b": 292.591,
+"id": "h1_2",
+"yr": "1804",
+"lb": "Haiti, filmed 1942",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "h1",
+"a": 292.591,
+"b": 297.132,
+"id": "h1_3",
+"yr": "1804",
+"ov": []
+},
+{
+"kind": "film",
+"src": "haiti",
+"at": 284,
+"tin": "flash",
+"ov": [
+{
+"k": "q",
+"t": 301.059,
+"s": "founded a nation",
+"y": 930,
+"z": 120
+}
+],
+"line": "h2",
+"a": 297.132,
+"b": 302.407,
+"id": "h2_0",
+"yr": "1804",
+"lb": "Haiti, filmed 1942"
+},
+{
+"kind": "code",
+"tin": "burn",
+"line": "h2",
+"a": 302.407,
+"b": 305.98,
+"id": "h2_1",
+"yr": "1804",
+"ov": []
+},
+{
+"kind": "film",
+"src": "printing",
+"at": 28.6,
+"tin": "whip",
+"line": "h3",
+"a": 305.98,
+"b": 310.218,
+"id": "h3_0",
+"yr": "1804",
+"lb": "Printing works, 1947 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "printing",
+"at": 131,
+"tin": "flash",
+"ov": [
+{
+"k": "big",
+"t": 310.647,
+"s": "2010",
+"x": 1560,
+"y": 345,
+"z": 230
+}
+],
+"line": "h3",
+"a": 310.218,
+"b": 314.72,
+"id": "h3_1",
+"yr": "1804",
+"lb": "Printing works, 1947 film"
+},
+{
+"kind": "film",
+"src": "printing",
+"at": 142,
+"tin": "zoom",
+"line": "h3",
+"a": 314.72,
+"b": 318.149,
+"id": "h3_2",
+"yr": "1804",
+"lb": "Printing works, 1947 film",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "flash",
+"line": "h3",
+"a": 318.149,
+"b": 319.984,
+"id": "h3_3",
+"yr": "1804",
+"ov": []
+},
+{
+"kind": "film",
+"src": "haiti",
+"at": 188,
+"tin": "burn",
+"ov": [
+{
+"k": "q",
+"t": 321.641,
+"s": "squash soup",
+"y": 600,
+"z": 200
+}
+],
+"line": "h4",
+"a": 319.984,
+"b": 322.53,
+"id": "h4_0",
+"yr": "1804",
+"lb": "Haiti, filmed 1942"
+},
+{
+"kind": "film",
+"src": "haiti",
+"at": 540,
+"tin": "whip",
+"line": "h4",
+"a": 322.53,
+"b": 324.786,
+"id": "h4_1",
+"yr": "1804",
+"lb": "Haiti, filmed 1942",
+"ov": []
+},
+{
+"kind": "film",
+"src": "haiti",
+"at": 176,
+"tin": "cut",
+"ov": [
+{
+"k": "stamp",
+"t": 325.401,
+"s": "FORBIDDEN"
+}
+],
+"line": "h4",
+"a": 324.786,
+"b": 326.973,
+"id": "h4_2",
+"yr": "1804",
+"lb": "Haiti, filmed 1942"
+},
+{
+"kind": "film",
+"src": "haiti",
+"at": 205.7,
+"tin": "zoom",
+"line": "h4",
+"a": 326.973,
+"b": 328.614,
+"id": "h4_3",
+"yr": "1804",
+"lb": "Haiti, filmed 1942",
+"ov": []
+},
+{
+"kind": "film",
+"src": "haiti",
+"at": 277,
+"tin": "flash",
+"ov": [
+{
+"k": "big",
+"t": 328.614,
+"s": "EVERYONE DOES",
+"x": 960,
+"y": 930,
+"z": 200
+}
+],
+"line": "h4",
+"a": 328.614,
+"b": 330.091,
+"id": "h4_4",
+"yr": "1804",
+"lb": "Haiti, filmed 1942"
+},
+{
+"kind": "code",
+"line": "i1",
+"a": 331.991,
+"b": 336.501,
+"id": "i1_0",
+"yr": "1801",
+"tin": "rw",
+"yrin": 1,
+"ov": []
+},
+{
+"kind": "film",
+"src": "pal",
+"at": 34,
+"tin": "zoom",
+"line": "i1",
+"a": 336.501,
+"b": 338.069,
+"id": "i1_1",
+"yr": "1801",
+"lb": "Palomar Observatory, California",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "flash",
+"line": "i1",
+"a": 338.069,
+"b": 340.256,
+"id": "i1_2",
+"yr": "1801",
+"ov": []
+},
+{
+"kind": "film",
+"src": "pal",
+"at": 44,
+"tin": "whip",
+"nolb": 1,
+"line": "i2",
+"a": 340.256,
+"b": 341.9,
+"id": "i2_0",
+"yr": "1801",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "burn",
+"line": "i2",
+"a": 341.9,
+"b": 348.869,
+"id": "i2_1",
+"yr": "1801",
+"ov": []
+},
+{
+"kind": "film",
+"src": "printing",
+"at": 132.5,
+"tin": "whip",
+"nolb": 1,
+"line": "i3",
+"a": 348.869,
+"b": 351.334,
+"id": "i3_0",
+"yr": "1801",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "i3",
+"a": 351.334,
+"b": 360.448,
+"id": "i3_1",
+"yr": "1801",
+"ov": []
+},
+{
+"kind": "film",
+"src": "ceres",
+"at": 5,
+"tin": "zoom",
+"ov": [
+{
+"k": "big",
+"t": 360.548,
+"s": "CERES",
+"x": 960,
+"y": 950,
+"z": 230
+}
+],
+"line": "i4",
+"a": 360.448,
+"b": 363.074,
+"id": "i4_0",
+"yr": "1801",
+"lb": "Ceres, flyover from Dawn data. NASA/JPL-Caltech/UCLA/MPS/DLR/IDA"
+},
+{
+"kind": "film",
+"src": "ceres",
+"at": 18,
+"tin": "whip",
+"line": "i4",
+"a": 363.074,
+"b": 366.18,
+"id": "i4_1",
+"yr": "1801",
+"lb": "Ceres, flyover from Dawn data. NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+"ov": []
+},
+{
+"kind": "film",
+"src": "ceres",
+"at": 46,
+"tin": "burn",
+"ov": [
+{
+"k": "q",
+"t": 366.758,
+"s": "this is that moving star",
+"y": 930,
+"z": 110
+}
+],
+"line": "i4",
+"a": 366.18,
+"b": 368.607,
+"id": "i4_2",
+"yr": "1801",
+"lb": "Ceres, flyover from Dawn data. NASA/JPL-Caltech/UCLA/MPS/DLR/IDA"
+},
+{
+"kind": "film",
+"src": "london",
+"at": 426.4,
+"line": "j1",
+"a": 370.507,
+"b": 373.838,
+"id": "j1_0",
+"yr": null,
+"tin": "rw",
+"lb": "London, 1920s film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "london",
+"at": 163,
+"tin": "whip",
+"line": "j1",
+"a": 373.838,
+"b": 376.477,
+"id": "j1_1",
+"yr": null,
+"lb": "London, 1920s film",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "j1",
+"a": 376.477,
+"b": 379.568,
+"id": "j1_2",
+"yr": null,
+"ov": []
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "j2",
+"a": 379.568,
+"b": 391.403,
+"id": "j2_0",
+"yr": null,
+"ov": []
+},
+{
+"kind": "film",
+"src": "london",
+"at": 717.3,
+"tin": "flash",
+"ov": [
+{
+"k": "strike",
+"t": 393.386,
+"s": "ANCIENT",
+"z": 300,
+"until": 394.329
+}
+],
+"line": "j3",
+"a": 391.403,
+"b": 394.329,
+"id": "j3_0",
+"yr": null,
+"lb": "London, 1920s film"
+},
+{
+"kind": "film",
+"src": "london",
+"at": 228,
+"tin": "cut",
+"ov": [
+{
+"k": "strike",
+"t": 394.329,
+"s": "NATURAL",
+"z": 300
+}
+],
+"line": "j3",
+"a": 394.329,
+"b": 395.199,
+"id": "j3_1",
+"yr": null,
+"lb": "London, 1920s film"
+},
+{
+"kind": "film",
+"src": "london",
+"at": 750,
+"tin": "cut",
+"ov": [
+{
+"k": "strike",
+"t": 395.199,
+"s": "OBVIOUS",
+"z": 300
+}
+],
+"line": "j3",
+"a": 395.199,
+"b": 396.07,
+"id": "j3_2",
+"yr": null,
+"lb": "London, 1920s film"
+},
+{
+"kind": "film",
+"src": "times",
+"at": 737.2,
+"tin": "flash",
+"nolb": 1,
+"ov": [
+{
+"k": "big",
+"t": 396.65,
+"s": "A DECISION",
+"x": 960,
+"y": 640,
+"z": 280,
+"col": "red"
+}
+],
+"line": "j3",
+"a": 396.07,
+"b": 397.375,
+"id": "j3_3",
+"yr": null
+},
+{
+"kind": "film",
+"src": "caesar",
+"at": 2872,
+"tin": "burn",
+"nolb": 1,
+"ov": [
+{
+"k": "q",
+"t": 397.375,
+"s": "So whose was it?",
+"y": 600,
+"z": 190
+}
+],
+"line": "j3",
+"a": 397.375,
+"b": 399.156,
+"id": "j3_4",
+"yr": null
+},
+{
+"kind": "film",
+"src": "caesar",
+"at": 325,
+"line": "k1",
+"a": 401.056,
+"b": 405.921,
+"id": "k1_0",
+"yr": "45 BC",
+"tin": "rw",
+"yrin": 1,
+"lb": "“Julius Caesar”, 1914 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "caesar",
+"at": 57,
+"tin": "whip",
+"line": "k1",
+"a": 405.921,
+"b": 407.236,
+"id": "k1_1",
+"yr": "45 BC",
+"lb": "“Julius Caesar”, 1914 film",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "k1",
+"a": 407.236,
+"b": 416.133,
+"id": "k1_2",
+"yr": "45 BC",
+"ov": []
+},
+{
+"kind": "film",
+"src": "caesar",
+"at": 2495,
+"tin": "flash",
+"line": "k2",
+"a": 416.133,
+"b": 419.288,
+"id": "k2_0",
+"yr": "45 BC",
+"lb": "“Julius Caesar”, 1914 film",
+"ov": []
+},
+{
+"kind": "code",
+"tin": "burn",
+"line": "k2",
+"a": 419.288,
+"b": 424.003,
+"id": "k2_1",
+"yr": "45 BC",
+"ov": []
+},
+{
+"kind": "film",
+"src": "cabiria",
+"at": 302,
+"tin": "burn",
+"nolb": 1,
+"ov": [
+{
+"k": "q",
+"t": 424.003,
+"s": "One more stop.",
+"y": 600,
+"z": 190
+}
+],
+"line": "k3",
+"a": 424.003,
+"b": 425.561,
+"id": "k3_0",
+"yr": "45 BC"
+},
+{
+"kind": "code",
+"line": "l1",
+"a": 427.461,
+"b": 431.924,
+"id": "l1_0",
+"yr": "153 BC",
+"tin": "rw",
+"yrin": 1,
+"ov": []
+},
+{
+"kind": "film",
+"src": "cabiria",
+"at": 204,
+"tin": "burn",
+"ov": [
+{
+"k": "big",
+"t": 432.797,
+"s": "A WALL",
+"x": 1500,
+"y": 950,
+"z": 230
+}
+],
+"line": "l1",
+"a": 431.924,
+"b": 433.379,
+"id": "l1_1",
+"yr": "153 BC",
+"lb": "“Cabiria”, 1914 film"
+},
+{
+"kind": "film",
+"src": "caesar",
+"at": 1410,
+"tin": "whip",
+"ov": [
+{
+"k": "big",
+"t": 434.471,
+"s": "STOP.",
+"x": 960,
+"y": 680,
+"z": 430,
+"col": "red"
+}
+],
+"line": "l1",
+"a": 433.379,
+"b": 435.125,
+"id": "l1_2",
+"yr": "153 BC",
+"lb": "“Julius Caesar”, 1914 film"
+},
+{
+"kind": "film",
+"src": "cabiria",
+"at": 214,
+"tin": "flash",
+"ov": [
+{
+"k": "q",
+"t": 435.78,
+"s": "No.",
+"y": 660,
+"z": 420
+}
+],
+"line": "l1",
+"a": 435.125,
+"b": 436.435,
+"id": "l1_3",
+"yr": "153 BC",
+"lb": "“Cabiria”, 1914 film"
+},
+{
+"kind": "film",
+"src": "cabiria",
+"at": 262,
+"tin": "burn",
+"ov": [
+{
+"k": "big",
+"t": 436.944,
+"s": "WAR",
+"x": 960,
+"y": 700,
+"z": 480
+}
+],
+"line": "l1",
+"a": 436.435,
+"b": 437.973,
+"id": "l1_4",
+"yr": "153 BC",
+"lb": "“Cabiria”, 1914 film"
+},
+{
+"kind": "film",
+"src": "caesar",
+"at": 1356,
+"tin": "whip",
+"line": "l2",
+"a": 437.973,
+"b": 441.541,
+"id": "l2_0",
+"yr": "153 BC",
+"lb": "“Julius Caesar”, 1914 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "caesar",
+"at": 866,
+"tin": "burn",
+"ov": [
+{
+"k": "months",
+"t": 441.809,
+"to": 0
+}
+],
+"line": "l2",
+"a": 441.541,
+"b": 445.899,
+"id": "l2_1",
+"yr": "153 BC",
+"lb": "“Julius Caesar”, 1914 film"
+},
+{
+"kind": "film",
+"src": "caesar",
+"at": 2602,
+"tin": "whip",
+"ov": [
+{
+"k": "big",
+"t": 446.704,
+"s": "CANNOT WAIT",
+"x": 960,
+"y": 940,
+"z": 230
+}
+],
+"line": "l2",
+"a": 445.899,
+"b": 448.229,
+"id": "l2_2",
+"yr": "153 BC",
+"lb": "“Julius Caesar”, 1914 film"
+},
+{
+"kind": "film",
+"src": "caesar",
+"at": 1789,
+"tin": "flash",
+"ov": [
+{
+"k": "months",
+"t": 448.329,
+"to": 1,
+"mv": 449.677
+}
+],
+"line": "l3",
+"a": 448.229,
+"b": 453.936,
+"id": "l3_0",
+"yr": "153 BC",
+"lb": "“Julius Caesar”, 1914 film"
+},
+{
+"kind": "code",
+"tin": "flash",
+"line": "l4",
+"a": 453.936,
+"b": 457.483,
+"id": "l4_0",
+"yr": "153 BC",
+"ov": []
+},
+{
+"kind": "film",
+"src": "fw",
+"at": 1359,
+"tin": "flash",
+"line": "m1",
+"a": 457.483,
+"b": 459.471,
+"id": "m1_0",
+"yr": null,
+"lb": "Fireworks, Washington, 1976",
+"ov": []
+},
+{
+"kind": "film",
+"src": "times",
+"at": 741,
+"tin": "whip",
+"line": "m1",
+"a": 459.471,
+"b": 460.459,
+"id": "m1_1",
+"yr": null,
+"lb": "New York, 1932 home movie",
+"ov": []
+},
+{
+"kind": "film",
+"src": "fw",
+"at": 1339.6,
+"tin": "burn",
+"line": "m1",
+"a": 460.459,
+"b": 463.687,
+"id": "m1_2",
+"yr": null,
+"lb": "Fireworks, Washington, 1976",
+"ov": []
+},
+{
+"kind": "film",
+"src": "caesar",
+"at": 2765,
+"tin": "whip",
+"line": "m1",
+"a": 463.687,
+"b": 465.927,
+"id": "m1_3",
+"yr": null,
+"lb": "“Julius Caesar”, 1914 film",
+"ov": []
+},
+{
+"kind": "film",
+"src": "cabiria",
+"at": 303,
+"tin": "burn",
+"ov": [
+{
+"k": "q",
+"t": 466.52,
+"s": "one town would not stop building a wall",
+"y": 930,
+"z": 86
+}
+],
+"line": "m1",
+"a": 465.927,
+"b": 469.483,
+"id": "m1_4",
+"yr": null,
+"lb": "“Cabiria”, 1914 film"
+},
+{
+"kind": "code",
+"tin": "flash",
+"line": "m2",
+"a": 469.483,
+"b": 476.468,
+"id": "m2_0",
+"yr": null,
+"ov": []
+},
+{
+"kind": "film",
+"src": "lunik",
+"at": 5.5,
+"tin": "burn",
+"line": "m3",
+"a": 476.468,
+"b": 479.622,
+"id": "m3_0",
+"yr": null,
+"lb": "Universal newsreel, 1959",
+"ov": []
+},
+{
+"kind": "film",
+"src": "lunik",
+"at": 50.2,
+"tin": "whip",
+"nolb": 1,
+"line": "m3",
+"a": 479.622,
+"b": 481.123,
+"id": "m3_1",
+"yr": null,
+"ov": []
+},
+{
+"kind": "film",
+"src": "lunik",
+"at": 58.5,
+"tin": "flash",
+"nolb": 1,
+"ov": [
+{
+"k": "big",
+"t": 481.396,
+"s": "MISSED",
+"x": 960,
+"y": 960,
+"z": 300,
+"col": "red",
+"dur": 2.2
+}
+],
+"line": "m3",
+"a": 481.123,
+"b": 483.293,
+"id": "m3_2",
+"yr": null
+},
+{
+"kind": "code",
+"tin": "zoom",
+"line": "m3",
+"a": 483.293,
+"b": 490.993,
+"id": "m3_3",
+"yr": null,
+"ov": []
+}
+],
+"rw": [
+{
+"id": "a5",
+"a": 32.016,
+"b": 33.916,
+"y": [
+2027,
+2002
+],
+"next": "b1"
+},
+{
+"id": "b3",
+"a": 57.522666666666666,
+"b": 59.422666666666665,
+"y": [
+2002,
+1993
+],
+"next": "n1"
+},
+{
+"id": "n3",
+"a": 87.908,
+"b": 89.808,
+"y": [
+1993,
+1983
+],
+"next": "c1"
+},
+{
+"id": "c4",
+"a": 122.81066666666668,
+"b": 124.71066666666668,
+"y": [
+1983,
+1970
+],
+"next": "d1"
+},
+{
+"id": "d3",
+"a": 151.952,
+"b": 153.852,
+"y": [
+1970,
+1892
+],
+"next": "e1"
+},
+{
+"id": "e6",
+"a": 207.16933333333333,
+"b": 209.06933333333333,
+"y": [
+1892,
+1863
+],
+"next": "f1"
+},
+{
+"id": "f5",
+"a": 253.88666666666666,
+"b": 255.78666666666666,
+"y": [
+1863,
+1818
+],
+"next": "g1"
+},
+{
+"id": "g3",
+"a": 282.6293333333333,
+"b": 284.5293333333333,
+"y": [
+1818,
+1804
+],
+"next": "h1"
+},
+{
+"id": "h4",
+"a": 330.0906666666666,
+"b": 331.9906666666666,
+"y": [
+1804,
+1801
+],
+"next": "i1"
+},
+{
+"id": "i4",
+"a": 368.6066666666665,
+"b": 370.5066666666665,
+"y": [
+1801,
+1752
+],
+"next": "j1"
+},
+{
+"id": "j3",
+"a": 399.1559999999998,
+"b": 401.05599999999976,
+"y": [
+1752,
+-44
+],
+"next": "k1"
+},
+{
+"id": "k3",
+"a": 425.56133333333304,
+"b": 427.461333333333,
+"y": [
+-44,
+-152
+],
+"next": "l1"
+}
+]
+}

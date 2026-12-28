@@ -1,0 +1,69 @@
+[
+["a0","Nothing in the sky begins today.",0.5],
+["a1","The shortest day of the year has already passed. The stars don't reset. Nature has no interest at all in January first.",0.5],
+["a2","And yet, on this one date, a nation was born. Millions of people were declared free. A monster was published. And the internet was switched on.",0.4],
+["a3","So why this day?",0.7],
+["a4","Somebody picked it. And the reason is a war you have probably never heard of.",0.4],
+["a5","To find it, we have to go backwards.",2.4],
+
+["b1","Two thousand and two. Midnight. And in twelve countries, the money changes.",0.4],
+["b2","Seven point four billion banknotes. Thirty-eight billion coins. Not one of them legal tender, until the clock struck twelve.",0.4],
+["b3","The euro had already existed for three years, but only on screens and bank statements. On January first, it became something you could drop.",2.2],
+
+["n1","Nineteen ninety-three. At the stroke of midnight, an entire country stops existing. Czechoslovakia goes to bed as one state, and wakes up as two.",0.4],
+["n2","No war. Not a shot. Not even a referendum. They called it the Velvet Divorce. They divided the trains and the army, two to one. The gold, they argued about for years.",0.4],
+["n3","They even agreed that neither side would keep the flag. The Czechs kept the flag.",2.3],
+
+["c1","Nineteen eighty-three. There are about four hundred computers on a network called the ARPANET. They all speak the same language. And they have been given a deadline.",0.4],
+["c2","On January first, the old language gets switched off. Learn the new one, or disappear.",0.5],
+["c3","Not everyone made it in time. Stragglers took months. The engineers who got through it had a button made. It said: I survived the TCP transition.",0.4],
+["c4","That new language is still running. It is how this video is reaching you, right now.",2.2],
+
+["d1","Nineteen seventy. Midnight. And on this January first, nothing happened.",0.6],
+["d2","But for most of the computers on Earth, this is the beginning of time. They tell the date by counting the seconds since this exact moment.",0.4],
+["d3","The engineers who chose it weren't marking anything. It was just convenient. So if an old phone ever told you it was nineteen seventy, it had simply lost count, and gone back to zero.",2.2],
+
+["e1","Eighteen ninety-two. New York Harbor. A seventeen-year-old from County Cork, named Annie Moore, comes down a gangplank with her two younger brothers.",0.4],
+["e2","She is the first person through a brand new building, on a small island called Ellis. An official hands her a ten dollar gold coin, and wishes her a happy new year.",0.4],
+["e3","About twelve million people would follow her. These are some of them, filmed in nineteen oh three.",0.6],
+["e4","And then, history lost her. For decades, the story went that Annie headed west, and died in Texas. It was repeated everywhere. And it was the wrong Annie.",0.4],
+["e5","The Texas Annie, it turned out, was born in Illinois. The real one had never left New York. In two thousand and six, researchers found her in a cemetery in Queens. In an unmarked grave.",0.5],
+["e6","She has a headstone now.",2.4],
+
+["f1","Eighteen sixty-three. Washington. Abraham Lincoln has spent hours shaking hands, at the White House New Year's reception.",0.4],
+["f2","Now he picks up a pen. And his hand is trembling so badly, that he cannot write.",0.5],
+["f3","He stops. For a moment, he said later, he felt something close to superstition. Then he remembers the hundreds of handshakes, and laughs.",0.4],
+["f4","I never, in my life, he says, felt more certain that I was doing right. And he signs.",0.6],
+["f5","The Emancipation Proclamation declared more than three million enslaved people free. Most of them were still behind enemy lines. So nearly two hundred thousand Black men put on a uniform, and helped to make it true.",2.3],
+
+["g1","Eighteen eighteen. London. A small publisher releases a strange new novel. Five hundred copies. And no author's name.",0.4],
+["g2","Readers assume it was written by a man. A poet named Percy Shelley, probably. He had, in fact, written the preface.",0.4],
+["g3","It was written by his wife. She started it at eighteen. She was twenty when it came out. Her name was Mary Shelley. And the book was Frankenstein.",2.3],
+
+["h1","Eighteen oh four. The port of Gonaïves. An army of people who had been enslaved has just beaten the army of Napoleon. And Jean-Jacques Dessalines declares a new country. Haiti.",0.4],
+["h2","It is the only slave revolution in history that ended by founding a nation. And then, the document itself went missing.",0.4],
+["h3","For generations, nobody could find an original printed copy. Until twenty ten, when a graduate student named Julia Gaffield was reading old papers in an archive in London. And there it was.",0.5],
+["h4","In Haiti, today smells of squash soup. Enslaved people grew the squash, and were not allowed to eat it. So every January first, everyone does.",2.3],
+
+["i1","Eighteen oh one. Palermo, Sicily. A priest named Giuseppe Piazzi is mapping the stars. And one of them moves.",0.5],
+["i2","He follows it for six weeks. Then it slips behind the glare of the Sun, and it is gone. Nobody on Earth can say where it will come out.",0.4],
+["i3","A twenty-four-year-old named Carl Gauss takes a handful of the sightings, invents the mathematics he needs, and says: look there. In December, they looked. And there it was.",0.4],
+["i4","Ceres. The first asteroid ever found. Two centuries later, we sent a spacecraft. This is that moving star.",2.4],
+
+["j1","Now, something strange. In England, for centuries, the official year did not begin today. It began on the twenty-fifth of March.",0.4],
+["j2","So the day after March twenty-fourth, seventeen fifty, was March twenty-fifth, seventeen fifty-one. The first year to officially start in January, was seventeen fifty-two.",0.4],
+["j3","Which means January first is not ancient, or natural, or obvious. It is a decision. So whose was it?",2.4],
+
+["k1","Forty-five B.C. The Roman calendar has drifted so far from the seasons, that Julius Caesar has to stretch one year to four hundred and forty-five days, just to catch up. They called it the last year of confusion.",0.4],
+["k2","Then, on January first, he starts the clock again. But even Caesar didn't choose the date. He inherited it.",1.0],
+["k3","One more stop.",2.2],
+
+["l1","One hundred and fifty-three B.C. A town in Spain called Segeda is building a wall. Rome orders it to stop. The town refuses. So, it is war.",0.4],
+["l2","But Rome has a problem. Its armies are led by consuls, and the new consuls don't take office until the middle of March. Rome cannot wait that long.",0.4],
+["l3","So they move the date. The new men start early. On the first of January.",0.8],
+["l4","And nobody ever moved it back.",1.2],
+
+["m1","The fireworks, the resolutions, the countdown. All of it lands on this night, and not in March, because twenty-one centuries ago, one town would not stop building a wall.",0.8],
+["m2","That was January first. If it's your birthday, this one was yours. And if it isn't, yours is coming.",0.5],
+["m3","Tomorrow, January second. A spacecraft is fired straight at the Moon. And misses.",9.0]
+]

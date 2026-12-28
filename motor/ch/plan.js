@@ -1,0 +1,3 @@
+const fs=require('fs');const L=JSON.parse(fs.readFileSync(__dirname+'/script.json'));
+const YEARS={a5:[2027,2002],b3:[2002,1993],n3:[1993,1983],c4:[1983,1970],d3:[1970,1892],e6:[1892,1863],f5:[1863,1818],g3:[1818,1804],h4:[1804,1801],i4:[1801,1752],j3:[1752,-44],k3:[-44,-152]};
+module.exports=function(vo){let T=.6;const out=L.map(([id,s,gap])=>{const b=fs.readFileSync(`${vo}/${id}.wav`);const rate=b.readUInt32LE(24),ba=b.readUInt16LE(32);const di=b.indexOf('data');const v=b.readUInt32LE(di+4)/ba/rate;const tr=YEARS[id]?1.9:0;const o={id,s,v,t0:T,end:T+v+gap,tr,years:YEARS[id]};T=o.end;return o});out[0].lead=.6;return{lines:out,total:T}}
